@@ -72,41 +72,13 @@ This type of analysis can support investment research, company prioritization, s
 * Machine Learning
 * Feature Engineering
 
-## Repository Structure
-
-```text
-us-stocks-ml-classification/
-│
-├── README.md
-├── requirements.txt
-├── .gitignore
-│
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── notebooks/
-│   └── 01_us_stocks_indicators_ml_analysis.ipynb
-│
-├── src/
-│   ├── data_preparation.py
-│   ├── modeling.py
-│   └── clustering.py
-│
-├── reports/
-│   ├── figures/
-│   └── project_summary.md
-│
-└── presentation/
-    └── gamma_prompt.md
-```
 
 ## How to Run the Project
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/us-stocks-ml-classification.git
+git clone https://github.com/Deunich/us-stocks-ml-classification.git
 cd us-stocks-ml-classification
 ```
 
